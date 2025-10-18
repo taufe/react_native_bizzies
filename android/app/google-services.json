@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "580485724155",
+    "project_id": "react-native-bizzies",
+    "storage_bucket": "react-native-bizzies.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580485724155:android:3d850db5a6240be948fd5e",
+        "android_client_info": {
+          "package_name": "com.bizzies"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "580485724155-nldsbnp07b9j81cftle3t9pe4qri5eat.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBhyLi7hXbWounneOcBVZOyVBcjw7cdKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "580485724155-nldsbnp07b9j81cftle3t9pe4qri5eat.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+export const USER = 'USER';
+export const SET_CURRENT_ROUTE = 'SET_CURRENT_ROUTE';
+export const VIDEOS = 'VIDEOS';
+export const FAVORITE_VIDEOS = 'FAVORITE_VIDEOS';
+export const RATING = 'RATING';
+export const CATEGORIES = 'CATEGORIES';
+export const PRODUCTS = 'PRODUCTS';
+export const EXPLORECLASSES = 'EXPLORECLASSES';
+export const YOURCLASSES = 'YOURCLASSES';
+export const PREEXISTINGCONDITION = 'PREEXISTINGCONDITION';
+

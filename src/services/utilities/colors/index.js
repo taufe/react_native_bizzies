@@ -1,0 +1,97 @@
+export const colors = {
+  button: '#3c5abc',
+  background: '#1F0808',
+  clear: 'rgba(0,0,0,0)',
+  facebook: '#3b5998',
+  transparent: 'rgba(0,0,0,0)',
+  silver: '#F7F7F7',
+  steel: '#CCCCCC',
+  error: 'rgba(200, 0, 0, 0.8)',
+  ricePaper: 'rgba(255,255,255, 0.75)',
+  frost: '#D8D8D8',
+  cloud: 'rgba(200,200,200, 0.35)',
+  windowTint: 'rgba(0, 0, 0, 0.4)',
+  panther: '#161616',
+  charcoal: '#595959',
+  coal: '#2d2d2d',
+  bloodOrange: '#fb5f26',
+  ember: 'rgba(164, 0, 48, 0.5)',
+  fire: '#e73536',
+  drawer: 'rgba(30, 30, 29, 0.95)',
+  eggplant: '#251a34',
+  border: '#483F53',
+  banner: '#5F3E63',
+  simpletext: 'gray',
+  labeltext: '#8091d0',
+
+  appGradiantColors: ['rgba(108,92,231, 1)', 'rgba(214,48,49, 1)'],
+
+  appColor1: '#CC4906',
+  appColor2: 'rgba(214,48,49, 1)',
+
+  appTextColor1: '#000000',
+  appTextColor2: 'rgba(26,26,26, 1)',
+  appTextColor3: 'rgba(49,49,49, 1)',
+  appTextColor4: 'grey',
+  appTextColor5: '#A1A1A1',
+  appTextColor6: '#FFFFFF',
+  appTextColor7: '#666666',
+
+  appBgColor1: '#FFFFFF',
+  appBgColor2: '#F7F7F7',
+  appBgColor3: '#CCCCCC',
+  appBgColor4: '#414141',
+  appBgColor5: '#FAFAFA',
+  appBgColor6: '#F4F4F4',
+
+  bgColorDavis: '#417505',
+  bgColorFolsom: '#EBB41F',
+  bgColorRocklin: '#f5a623',
+  bgColorRoseville: '#9013fe',
+  bgColorSacramento: '#4a90e2',
+  bgColorVacaville: '#d0021b',
+
+  //BIZZIES colors
+  primary: '#FF9800',
+  textColor1: '#FFFFFF',
+  textColor2: '#333333',
+  textColor3: '#000000',
+  textColor4: '#808080',
+  textColor5: '#FF9800',
+  textColor6: '#58585A',
+  textColor7: '#444444',
+  textColor8: '#007E9D',
+
+
+  bgColor1: '#FDC22D',
+  bgColor2: '#FF9800',
+  bgColor3: '#D9D9D9',
+  bgColor4: 'rgba(253,194,45,0.15)',
+  bgColor5: '#CDCDCD',
+  bgColor6: '#DADADA',
+  bgColor7: '#151515',
+  bgColor8: '#9EC63B',
+  bgColor9: '#19C7FF',
+  bgColor10: '#F5F5F5',
+  bgColor11: 'rgba(0,126,157,0.2)',
+  bgColor12: '#FFE5E7',
+  bgColor13: '#EFDEF5',
+  bgColor14: 'rgba(0,126,157,0.1)',
+
+
+  starBg: '#FFB84F',
+
+
+  borderColor1: '#C2C9D1',
+  borderColor2: '#BBBBBB',
+
+  iconColor1: '#666666',
+  iconColor2: '#19C7FF',
+  iconColor3: '#3C3C3C',
+  iconColor4: 'rgba(143,137,137,0.24)',
+  iconColor5: '#121212',
+
+  gradiant2: ['rgba(0,0,0,0)', 'rgba(0,0,0,1)',],
+  gradiant3: ['rgba(255,152,0,1)', 'rgba(255,184,79,0.74)'],
+
+};
